@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Daily Knowledge</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #0f0f0f; color: #e0e0e0; max-width: 760px; margin: 0 auto; padding: 3rem 1.5rem; line-height: 1.7; }
+    h1 { font-size: 2rem; color: #ffffff; margin-bottom: 0.4rem; }
+    .updated { color: #888; font-size: 0.9rem; margin-bottom: 2.5rem; }
+    h2 { font-size: 1.15rem; color: #fe2c55; margin: 2rem 0 0.6rem; }
+    p, li { color: #ccc; margin-bottom: 0.6rem; }
+    ul { padding-left: 1.4rem; }
+    a { color: #fe2c55; }
+    footer { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid #222; color: #666; font-size: 0.85rem; }
+    .back { display: inline-block; margin-bottom: 2rem; color: #fe2c55; text-decoration: none; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <a class="back" href="index.html">← Back</a>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: February 19, 2026</p>
+
+  <h2>1. Overview</h2>
+  <p>
+    Daily Knowledge ("the App") is a personal, automated tool that publishes general knowledge
+    videos to a TikTok account. This Privacy Policy explains how the App handles information
+    in connection with the TikTok API.
+  </p>
+
+  <h2>2. Information We Collect</h2>
+  <p>The App does <strong>not</strong> collect personal data from end users. The only data processed by the App is:</p>
+  <ul>
+    <li>The TikTok OAuth access token of the account owner (stored locally and never shared).</li>
+    <li>Video content and metadata (title, hashtags) generated automatically and published to TikTok.</li>
+  </ul>
+
+  <h2>3. How We Use Information</h2>
+  <p>The App uses the TikTok access token solely to:</p>
+  <ul>
+    <li>Upload video files to the authenticated TikTok account.</li>
+    <li>Publish posts on behalf of the account owner.</li>
+  </ul>
+  <p>No data is sold, shared with third parties, or used for advertising purposes.</p>
+
+  <h2>4. Data Storage</h2>
+  <p>
+    All credentials (API keys, tokens) are stored locally in a <code>.env</code> file on the
+    account owner's machine. No data is transmitted to or stored on external servers controlled
+    by this App.
+  </p>
+
+  <h2>5. Third-Party Services</h2>
+  <p>The App interacts with the following third-party APIs:</p>
+  <ul>
+    <li><strong>TikTok API</strong> – for video publishing. Subject to TikTok's own Privacy Policy.</li>
+    <li><strong>Anthropic API (Claude)</strong> – for script generation. No personal user data is sent.</li>
+    <li><strong>HeyGen API</strong> – for AI video generation. No personal user data is sent.</li>
+  </ul>
+
+  <h2>6. Data Retention</h2>
+  <p>
+    Generated scripts and videos are stored temporarily on the account owner's local machine
+    and may be deleted at any time. The App does not retain any data beyond what is needed
+    for a single publish cycle.
+  </p>
+
+  <h2>7. Children's Privacy</h2>
+  <p>
+    The App is not directed at children under 13. No personal data from minors is knowingly
+    collected or processed.
+  </p>
+
+  <h2>8. Changes to This Policy</h2>
+  <p>
+    This policy may be updated occasionally. The "Last updated" date at the top of this page
+    will reflect any changes.
+  </p>
+
+  <h2>9. Contact</h2>
+  <p>
+    For any questions regarding this Privacy Policy, please open an issue on the project
+    repository or contact the account owner directly.
+  </p>
+
+  <footer>
+    &copy; 2026 Daily Knowledge. Personal project. All rights reserved.
+  </footer>
+</body>
+</html>
